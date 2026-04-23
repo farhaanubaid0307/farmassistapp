@@ -1,0 +1,6 @@
+// INSTRUCTIONS FOR USER:
+// 1. Create a new folder named "images" in: c:\Users\Farhaan\OneDrive\Desktop\farmassist\Farmassist\public\
+// 2. Place your LOGO.png file (the one provided in chat) into this directory
+// 3. Ensure the filename is exactly "LOGO.png" (case-sensitive)
+// 4. Path should be: c:\Users\Farhaan\OneDrive\Desktop\farmassist\Farmassist\public\images\LOGO.png
+// 5. After adding the file, rebuild the app and test the PWA installation

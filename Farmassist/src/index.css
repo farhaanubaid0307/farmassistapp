@@ -1,0 +1,343 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Badge Components */
+  .badge-base {
+    @apply inline-flex items-center justify-center px-3 py-1 rounded-badge font-medium text-sm transition-colors;
+  }
+
+  .badge-success {
+    @apply badge-base bg-success-50 text-success-700 border border-success-200;
+  }
+
+  .badge-warning {
+    @apply badge-base bg-warning-50 text-warning-700 border border-warning-200;
+  }
+
+  .badge-danger {
+    @apply badge-base bg-danger-50 text-danger-700 border border-danger-200;
+  }
+
+  .badge-info {
+    @apply badge-base bg-info-50 text-info-700 border border-info-200;
+  }
+
+  .badge-primary {
+    @apply badge-base bg-primary-50 text-primary-700 border border-primary-200;
+  }
+
+  .badge-sm {
+    @apply px-2 py-0.5 text-xs;
+  }
+
+  .badge-md {
+    @apply px-3 py-1 text-sm;
+  }
+
+  .badge-lg {
+    @apply px-4 py-1.5 text-base;
+  }
+
+  /* Icon Containers */
+  .icon-container {
+    @apply inline-flex items-center justify-center rounded-lg transition-colors;
+  }
+
+  .icon-sm {
+    @apply w-6 h-6 text-sm;
+  }
+
+  .icon-md {
+    @apply w-8 h-8 text-base;
+  }
+
+  .icon-lg {
+    @apply w-10 h-10 text-lg;
+  }
+
+  /* Progress Bars */
+  .progress-bar {
+    @apply w-full bg-gray-200 rounded-full overflow-hidden h-2;
+  }
+
+  .progress-bar-sm {
+    @apply w-full bg-gray-200 rounded-full overflow-hidden h-1.5;
+  }
+
+  .progress-bar-md {
+    @apply w-full bg-gray-200 rounded-full overflow-hidden h-2.5;
+  }
+
+  .progress-bar-lg {
+    @apply w-full bg-gray-200 rounded-full overflow-hidden h-4;
+  }
+
+  .progress-fill {
+    @apply h-full bg-gradient-to-r from-primary-500 to-primary-600 transition-all duration-300 ease-out;
+  }
+
+  .progress-fill-success {
+    @apply h-full bg-gradient-to-r from-success-400 to-success-600 transition-all duration-300 ease-out;
+  }
+
+  .progress-fill-warning {
+    @apply h-full bg-gradient-to-r from-warning-400 to-warning-600 transition-all duration-300 ease-out;
+  }
+
+  .progress-fill-danger {
+    @apply h-full bg-gradient-to-r from-danger-400 to-danger-600 transition-all duration-300 ease-out;
+  }
+
+  .progress-fill-info {
+    @apply h-full bg-gradient-to-r from-info-400 to-info-600 transition-all duration-300 ease-out;
+  }
+
+  @keyframes progress-fill {
+    0% {
+      width: 0%;
+    }
+    100% {
+      width: 100%;
+    }
+  }
+
+  .progress-animate {
+    animation: progress-fill 0.6s ease-out;
+  }
+
+  /* Mobile-First Utility Classes */
+  .touch-target {
+    @apply min-h-[44px] min-w-[44px];
+  }
+
+  .touch-target-lg {
+    @apply min-h-[48px] min-w-[48px];
+  }
+
+  .text-mobile-xs {
+    @apply text-xs sm:text-sm;
+  }
+
+  .text-mobile-sm {
+    @apply text-sm sm:text-base;
+  }
+
+  .text-mobile-base {
+    @apply text-base sm:text-lg;
+  }
+
+  .text-mobile-lg {
+    @apply text-lg sm:text-xl;
+  }
+
+  .card-mobile {
+    @apply p-3 sm:p-4;
+  }
+
+  .btn-mobile {
+    @apply min-h-[44px] px-4 py-3 text-sm sm:text-base font-medium;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  .focus-visible-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2;
+  }
+
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-primary-500;
+  }
+
+  /* Button Focus Styles */
+  .btn-focus {
+    @apply focus-visible-ring rounded transition-all duration-200;
+  }
+
+  /* Card Component */
+  .card {
+    @apply bg-white rounded-lg border border-gray-200 shadow-card;
+  }
+
+  .card-elevated {
+    @apply bg-white rounded-lg border border-gray-100 shadow-elevated;
+  }
+
+  /* Form Accessibility */
+  .form-input-focus {
+    @apply focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500;
+  }
+
+  /* Mobile Container Utilities */
+  .mobile-container {
+    @apply overflow-x-hidden max-w-full;
+  }
+
+  /* Enhanced Touch Target Utilities */
+  .touch-target {
+    @apply min-h-[44px] min-w-[44px];
+  }
+
+  .touch-interactive {
+    @apply min-h-[44px] min-w-[44px] flex items-center justify-center;
+  }
+
+  /* Mobile Button Utilities */
+  .btn-mobile-full {
+    @apply w-full sm:w-auto min-h-[44px] px-4 py-3 text-sm sm:text-base font-medium;
+  }
+
+  /* Mobile Card Utilities */
+  .card-mobile-sm {
+    @apply p-2 sm:p-3 md:p-4;
+  }
+
+  /* Responsive Heading Utilities */
+  .heading-mobile-sm {
+    @apply text-lg sm:text-xl md:text-2xl;
+  }
+
+  .heading-mobile-md {
+    @apply text-xl sm:text-2xl md:text-3xl;
+  }
+
+  /* Safe Area Utilities for Mobile (notches, etc.) */
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .safe-left {
+    padding-left: env(safe-area-inset-left);
+  }
+
+  .safe-right {
+    padding-right: env(safe-area-inset-right);
+  }
+}
+
+/* Digital Twin Styles */
+
+.digital-twin-container {
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.farm-grid-svg {
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+  touch-action: pan-x pan-y;
+  background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+}
+
+.dark .farm-grid-svg {
+  background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+}
+
+.crop-zone {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.crop-zone:hover {
+  filter: brightness(1.1);
+}
+
+.crop-zone-selected {
+  stroke: #1e40af;
+  stroke-width: 3;
+}
+
+.alert-badge {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.weather-overlay {
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.dark .weather-overlay {
+  background: rgba(31, 41, 55, 0.9);
+}
+
+.alert-panel {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.alert-panel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.alert-panel::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.alert-panel::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.alert-panel::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.dark .alert-panel::-webkit-scrollbar-track {
+  background: #374151;
+}
+
+.dark .alert-panel::-webkit-scrollbar-thumb {
+  background: #4b5563;
+}
+
+.dark .alert-panel::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Mobile-specific Digital Twin Adjustments */
+@media (max-width: 640px) {
+  .farm-grid-svg {
+    max-height: 400px;
+  }
+  
+  .alert-panel {
+    max-height: 12rem;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .alert-panel {
+    max-height: 18rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .alert-panel {
+    max-height: 24rem;
+  }
+}

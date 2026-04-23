@@ -1,0 +1,16 @@
+{
+  "appId": "com.farmassist.app",
+  "appName": "Fasal Vision",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "duration": 3000
+    },
+    "LocalNotifications": {}
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

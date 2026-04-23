@@ -1,0 +1,45 @@
+{
+  "host": "farmassist.com",
+  "package": "com.farmassist.app",
+  "launchUrl": "/",
+  "name": "FarmAssist",
+  "launcherIcon": "/icons/icon-192.png",
+  "iconUrl": "/icons/icon-512.png",
+  "maskableIconUrl": "/icons/icon-512-maskable.png",
+  "monochromeIconUrl": "/icons/icon-192.png",
+  "themeColor": "#2ecc71",
+  "textColor": "#000000",
+  "navigationColor": "#ffffff",
+  "backgroundColor": "#ffffff",
+  "startUrl": "/",
+  "orientation": "portrait",
+  "scope": "/",
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "Open the Dashboard",
+      "url": "/dashboard",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Finance",
+      "short_name": "Finance",
+      "description": "View Finance and Market Info",
+      "url": "/dashboard?tab=finance",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
